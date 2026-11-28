@@ -66,18 +66,18 @@ header img {
 }
 
 /* COMPANY CONTACT INFORMATION */
-.hero {
+.contact {
     text-align: center;
     margin: 20px auto;
     max-width: 840px;
 }
 
-.hero h1 {
+.contact h1 {
     font-size: 1.5rem;
     margin-bottom: 10px;
 }
 
-.hero p {
+.contact p {
     font-size: 1rem;
     margin: 5px;
 }
@@ -169,14 +169,14 @@ form button {
 }
 
 /* EMPLOYEE SECTION */
-.adventure {
+.employees {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     justify-content: space-between;
     align-items: center;
 }
 
-.adventure h2 {
+.employees h2 {
     margin-top: 10px;
     margin-bottom: 5px;
     grid-column: 1/6;
@@ -187,11 +187,11 @@ form button {
     font-size: 1rem;
 }
 
-.adventure figure {
+.employees figure {
     text-align: center;
 }
 
-.adventure figcaption {
+.employees figcaption {
     font-size: 14px;
     font-weight: bold;
     padding: 5px;
