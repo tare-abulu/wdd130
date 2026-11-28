@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/poll_form.css">
+    <title>Poll Form</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>WDD 130 | HTML Form - User Poll</h1>
+    </header>
+
+    <main>
+        <form action="#">
+            <fieldset>
+                <legend>Contact Information</legend>
+                <div class="form-item label-narrow">
+                    <label for="fullname">FullName: </label>
+                    <input type="text" name="fullname" id="fullname" required>
+                </div>
+                <div class="form-item label-narrow">
+                    <label for="useremail">Email</label>
+                    <input type="email" name="useremail" id="useremail" required>
+                </div>
+
+            </fieldset>
+            <fieldset>
+                <legend>Questions</legend>
+                <div class="form-item label-wide">
+                    <label for="questions">Whats Your Favorite Web Browser</label>
+                    <select name="questions" id="questions">
+                        <option value="Edge">MicroSoft Edge</option>
+                        <option value="Mini">Opera Mini</option>
+                        <option value="Edge">Google Chrome</option>
+                        <option value="FireFox">Mozilla FireFox</option>
+                        <option value="other">Other</option>
+                    </select>
+                    <label for="pet">Do you have a household pet?</label>
+                    <input type="checkbox" name="pet" id="pet">
+                    <label for="places">List the places you have lived:</label>
+                </div>
+                <textarea id="places" name="places" rows="4" placeholder="Stillwater Florida, Amsterdam Netherlands, Timbuktu Mali"></textarea>
+            </fieldset>
+
+            <button type="submit">Submit poll</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>
+            &copy; 2026 ⩩ Tare Jennifer Abulu ⩩ Delta State, Nigeria
+        </p>
+    </footer>
+
+</body>
+
+</html>
